@@ -1,0 +1,32 @@
+{
+  "_comment": "Booster packs added to loot tables. 'tables' entries are full-match regular expressions against the loot table id, so '.*:chests/.*' would cover any mod following the vanilla chests/ convention. Rules are checked in order and the FIRST match wins, so put specific rules above broad ones. Set 'rules' to [] to switch loot injection off.",
+  "rules": [
+    {
+      "id": "chosen_chests",
+      "tables": [
+        "minecraft:chests/village/village_savanna_house",
+        "minecraft:chests/village/village_snowy_house",
+        "minecraft:chests/village/village_desert_house",
+        "minecraft:chests/village/village_taiga_house",
+        "minecraft:chests/village/village_plains_house",
+        "minecraft:chests/village/village_temple",
+        "minecraft:chests/village/village_cartographer",
+        "minecraft:chests/village/village_fletcher",
+        "minecraft:chests/abandoned_mineshaft",
+        "minecraft:chests/ruined_portal",
+        "minecraft:chests/simple_dungeon",
+        "minecraft:chests/woodland_mansion",
+        "minecraft:chests/desert_pyramid",
+        "minecraft:chests/buried_treasure",
+        "minecraft:chests/stronghold_corridor",
+        "minecraft:chests/stronghold_crossing",
+        "minecraft:chests/stronghold_library"
+      ],
+      "chance": 0.6,
+      "count": {
+        "min": 1,
+        "max": 2
+      }
+    }
+  ]
+}

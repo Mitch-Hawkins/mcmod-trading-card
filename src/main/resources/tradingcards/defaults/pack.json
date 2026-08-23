@@ -1,0 +1,12 @@
+{
+  "_comment": "final_card_odds governs the LAST card revealed in a pack: a rarity is picked from these relative chances, then a card is chosen evenly from within it. Set it to {} to roll every card the ordinary way.",
+
+  "cards_per_pack": 5,
+
+  "final_card_odds": {
+    "rare": 70,
+    "ender": 22,
+    "mythic": 7,
+    "golden_caramel": 1
+  }
+}

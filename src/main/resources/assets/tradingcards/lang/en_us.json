@@ -1,0 +1,18 @@
+{
+  "itemGroup.tradingcards": "Trading Cards",
+
+  "item.tradingcards.trading_card": "Trading Card",
+  "item.tradingcards.trading_card.unknown": "Unknown Card (%s)",
+  "item.tradingcards.booster_pack": "Booster Pack",
+  "item.tradingcards.card_binder": "Card Binder",
+
+  "tradingcards.tooltip.card": "%s · %s",
+  "tradingcards.tooltip.card_set": "%s · %s",
+  "tradingcards.tooltip.card_number": "#%s",
+  "tradingcards.tooltip.card_number_of": "#%s/%s",
+  "tradingcards.tooltip.unknown_card": "Not in the current card set: %s",
+  "tradingcards.tooltip.binder": "%s / %s cards",
+
+  "tradingcards.binder.page": "Page %s / %s",
+  "tradingcards.screen.close_hint": "Press Esc or your inventory key to close"
+}

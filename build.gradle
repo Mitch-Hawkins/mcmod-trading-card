@@ -1,0 +1,123 @@
+plugins {
+    id 'java-library'
+    id 'eclipse'
+    id 'idea'
+    // NeoForge's official ModDevGradle plugin. Provides the Minecraft/NeoForge dependency,
+    // the runClient/runServer/runData tasks, and IDE run-config generation (IntelliJ,
+    // Eclipse and VS Code).
+    id 'net.neoforged.moddev' version '2.0.144'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+// Mojang ships Java 21 to end users starting in 1.20.5, so mods target Java 21.
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+
+// In development the card set under src/main/resources/tradingcards/defaults is the single source
+// of truth. The mod only writes those files into <gamedir>/config when they are missing, so
+// without this the run/ copy would shadow every edit made to the templates. Copying them in before
+// each run makes run/config/tradingcards a generated folder, like build/.
+var syncCardConfig = tasks.register("syncCardConfig", Copy) {
+    group = 'trading cards'
+    description = 'Copies the bundled card config templates into the dev run directory.'
+    from 'src/main/resources/tradingcards/defaults'
+    into layout.projectDirectory.dir('run/config/tradingcards')
+}
+
+neoForge {
+    version = project.neo_version
+
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+
+    runs {
+        client {
+            client()
+        }
+
+        server {
+            server()
+            programArgument '--nogui'
+        }
+
+        // Runs the data generators (models/lang/etc). Not used yet, but wired up for later.
+        data {
+            data()
+            programArguments.addAll '--mod', project.mod_id,
+                    '--all',
+                    '--output', file('src/generated/resources/').getAbsolutePath(),
+                    '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+
+        configureEach {
+            // Refresh the dev card config from the templates before every run, so editing
+            // src/main/resources/tradingcards/defaults is all that is needed to change the set.
+            taskBefore syncCardConfig
+
+            // "REGISTRIES" logs registry events, which is handy while adding new items.
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+// Include resources produced by the data generators, if/when they get used.
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+dependencies {
+    // Minecraft + NeoForge are supplied by the moddev plugin above.
+}
+
+// Expands the ${...} placeholders in src/main/templates into the real mod metadata,
+// so mod id / version / dependency ranges only have to be declared in gradle.properties.
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            neo_version_range      : neo_version_range,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+sourceSets.main.resources.srcDir generateModMetadata
+// Re-run metadata generation whenever the IDE reloads the Gradle project.
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('wrapper', Wrapper).configure {
+    distributionType = Wrapper.DistributionType.BIN
+}
+
+idea {
+    module {
+        downloadSources = true
+        downloadJavadoc = true
+    }
+}

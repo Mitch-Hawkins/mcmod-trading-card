@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "card_white_common_zombie",
+    "name": "Zombie",
+    "archetype": "white",
+    "rarity": "common",
+    "description": "Slow, patient, and never alone for long.",
+    "set": "base",
+    "number": 1
+  },
+  {
+    "id": "card_white_common_skeleton",
+    "name": "Skeleton",
+    "archetype": "white",
+    "rarity": "common",
+    "description": "Nocks an arrow before you finish turning around.",
+    "set": "base",
+    "number": 2
+  },
+  {
+    "id": "card_white_common_creeper",
+    "name": "Creeper",
+    "archetype": "white",
+    "rarity": "common",
+    "description": "The silence just before is the loudest part.",
+    "set": "base",
+    "number": 3
+  },
+  {
+    "id": "card_white_common_spider",
+    "name": "Spider",
+    "archetype": "white",
+    "rarity": "common",
+    "description": "Walls are only a suggestion.",
+    "set": "base",
+    "number": 4
+  },
+  {
+    "id": "card_white_common_villager",
+    "name": "Villager",
+    "archetype": "white",
+    "rarity": "common",
+    "description": "Trades hard, panics harder.",
+    "set": "base",
+    "number": 5
+  },
+  {
+    "id": "card_white_common_wandering_trader",
+    "name": "Wandering Trader",
+    "archetype": "white",
+    "rarity": "common",
+    "description": "Arrives uninvited, with llamas and questionable stock.",
+    "set": "base",
+    "number": 6
+  },
+  {
+    "id": "card_white_common_cat",
+    "name": "Cat",
+    "archetype": "white",
+    "rarity": "common",
+    "description": "Keeps the creepers away. Charges rent in fish.",
+    "set": "base",
+    "number": 7
+  },
+  {
+    "id": "card_white_rare_piglin",
+    "name": "Piglin",
+    "archetype": "white",
+    "rarity": "rare",
+    "description": "Will not negotiate without gold already in hand.",
+    "set": "base",
+    "number": 8
+  },
+  {
+    "id": "card_white_rare_hoglin",
+    "name": "Hoglin",
+    "archetype": "white",
+    "rarity": "rare",
+    "description": "Charges first, considers the terrain later.",
+    "set": "base",
+    "number": 9
+  },
+  {
+    "id": "card_white_rare_blaze",
+    "name": "Blaze",
+    "archetype": "white",
+    "rarity": "rare",
+    "description": "Burns brightest in the fortress it never leaves.",
+    "set": "base",
+    "number": 10
+  },
+  {
+    "id": "card_white_rare_ghast",
+    "name": "Ghast",
+    "archetype": "white",
+    "rarity": "rare",
+    "description": "Cries like a child, fires like a cannon.",
+    "set": "base",
+    "number": 11
+  },
+  {
+    "id": "card_white_rare_firewatch_tower",
+    "name": "D&T Firewatch Tower",
+    "archetype": "white",
+    "rarity": "rare",
+    "description": "A lantern above the treeline, kept lit by someone long gone.",
+    "set": "base",
+    "number": 12
+  },
+  {
+    "id": "card_white_rare_wild_ruins",
+    "name": "D&T Wild Ruins",
+    "archetype": "white",
+    "rarity": "rare",
+    "description": "Stone remembers what the forest has forgotten.",
+    "set": "base",
+    "number": 13
+  },
+  {
+    "id": "card_white_ender_warden",
+    "name": "Warden",
+    "archetype": "white",
+    "rarity": "ender",
+    "description": "Blind, deaf to reason, and never wrong about where you are.",
+    "set": "base",
+    "number": 14
+  },
+  {
+    "id": "card_white_ender_wither_skeleton",
+    "name": "Wither Skeleton",
+    "archetype": "white",
+    "rarity": "ender",
+    "description": "Its blade carries a rot no potion answers.",
+    "set": "base",
+    "number": 15
+  },
+  {
+    "id": "card_white_ender_elder_guardian",
+    "name": "Elder Guardian",
+    "archetype": "white",
+    "rarity": "ender",
+    "description": "The ocean's oldest tenant, and it wants you tired.",
+    "set": "base",
+    "number": 16
+  },
+  {
+    "id": "card_white_ender_sculk_catalyst",
+    "name": "Ancient City Sculk Catalyst",
+    "archetype": "white",
+    "rarity": "ender",
+    "description": "Every death here feeds the dark a little more.",
+    "set": "base",
+    "number": 17
+  },
+  {
+    "id": "card_white_mythic_chaos_emerald",
+    "name": "White Chaos Emerald",
+    "archetype": "white",
+    "rarity": "mythic",
+    "description": "The first of seven. Colourless only until it is held.",
+    "set": "base",
+    "number": 18
+  },
+  {
+    "id": "card_white_goldencaramel_founders_card",
+    "name": "Founder's Card",
+    "archetype": "white",
+    "rarity": "golden_caramel",
+    "description": "Signed by the first hand ever to open a pack.",
+    "set": "base",
+    "number": 19
+  },
+  {
+    "id": "card_red_common_cogwheel",
+    "name": "Create Cogwheel",
+    "archetype": "red",
+    "rarity": "common",
+    "description": "Every contraption begins with one tooth meeting another.",
+    "set": "base",
+    "number": 20
+  },
+  {
+    "id": "card_red_common_mechanical_piston",
+    "name": "Mechanical Piston",
+    "archetype": "red",
+    "rarity": "common",
+    "description": "Moves the world one block at a time.",
+    "set": "base",
+    "number": 21
+  },
+  {
+    "id": "card_red_common_wire_coil",
+    "name": "IE Wire Coil",
+    "archetype": "red",
+    "rarity": "common",
+    "description": "Copper wound tight, waiting for a current.",
+    "set": "base",
+    "number": 22
+  },
+  {
+    "id": "card_red_common_andesite_alloy",
+    "name": "Andesite Alloy",
+    "archetype": "red",
+    "rarity": "common",
+    "description": "The humble ingot behind every great machine.",
+    "set": "base",
+    "number": 23
+  },
+  {
+    "id": "card_red_common_millstone",
+    "name": "Create Millstone",
+    "archetype": "red",
+    "rarity": "common",
+    "description": "Grinds patiently, and asks only for rotation.",
+    "set": "base",
+    "number": 24
+  },
+  {
+    "id": "card_red_common_mechanical_mixer",
+    "name": "Create Mechanical Mixer",
+    "archetype": "red",
+    "rarity": "common",
+    "description": "Stirs until the recipe stops arguing.",
+    "set": "base",
+    "number": 25
+  },
+  {
+    "id": "card_red_common_water_wheel",
+    "name": "Create Water Wheel",
+    "archetype": "red",
+    "rarity": "common",
+    "description": "Free power, provided the river keeps its promise.",
+    "set": "base",
+    "number": 26
+  },
+  {
+    "id": "card_red_rare_excavator",
+    "name": "IE Excavator",
+    "archetype": "red",
+    "rarity": "rare",
+    "description": "Eats the hillside and files it under prospecting.",
+    "set": "base",
+    "number": 27
+  },
+  {
+    "id": "card_red_rare_mechanical_press",
+    "name": "Create Mechanical Press",
+    "archetype": "red",
+    "rarity": "rare",
+    "description": "Persuasion, applied vertically.",
+    "set": "base",
+    "number": 28
+  },
+  {
+    "id": "card_red_rare_sequenced_assembly",
+    "name": "Create Sequenced Assembly",
+    "archetype": "red",
+    "rarity": "rare",
+    "description": "Ten steps, in order, or start again.",
+    "set": "base",
+    "number": 29
+  },
+  {
+    "id": "card_red_rare_blast_furnace",
+    "name": "IE Blast Furnace",
+    "archetype": "red",
+    "rarity": "rare",
+    "description": "Steel is only iron that was asked more firmly.",
+    "set": "base",
+    "number": 30
+  },
+  {
+    "id": "card_red_rare_encased_fan",
+    "name": "Create Encased Fan",
+    "archetype": "red",
+    "rarity": "rare",
+    "description": "Washing, smoking, or blowing you off the platform.",
+    "set": "base",
+    "number": 31
+  },
+  {
+    "id": "card_red_rare_chemical_thrower",
+    "name": "IE Chemical Thrower",
+    "archetype": "red",
+    "rarity": "rare",
+    "description": "Solves problems in a wide and flammable arc.",
+    "set": "base",
+    "number": 32
+  },
+  {
+    "id": "card_red_ender_arc_furnace",
+    "name": "IE Arc Furnace",
+    "archetype": "red",
+    "rarity": "ender",
+    "description": "Lightning in a box, rendering ore into obedience.",
+    "set": "base",
+    "number": 33
+  },
+  {
+    "id": "card_red_ender_deployer_array",
+    "name": "Create Deployer Contraption Array",
+    "archetype": "red",
+    "rarity": "ender",
+    "description": "A hundred hands on one shaft, and no complaints.",
+    "set": "base",
+    "number": 34
+  },
+  {
+    "id": "card_red_ender_railgun",
+    "name": "IE Railgun",
+    "archetype": "red",
+    "rarity": "ender",
+    "description": "Kinetic energy, delivered with an invoice.",
+    "set": "base",
+    "number": 35
+  },
+  {
+    "id": "card_red_ender_locomotive",
+    "name": "Create Locomotive",
+    "archetype": "red",
+    "rarity": "ender",
+    "description": "A timetable is its own kind of magic.",
+    "set": "base",
+    "number": 36
+  },
+  {
+    "id": "card_red_mythic_chaos_emerald",
+    "name": "Red Chaos Emerald",
+    "archetype": "red",
+    "rarity": "mythic",
+    "description": "Rotational force with a will of its own.",
+    "set": "base",
+    "number": 37
+  },
+  {
+    "id": "card_red_mythic_automaton",
+    "name": "The Automaton",
+    "archetype": "red",
+    "rarity": "mythic",
+    "description": "It finished the factory. Then it kept building.",
+    "set": "base",
+    "number": 38
+  },
+  {
+    "id": "card_blue_common_basic_spellbook",
+    "name": "Basic Spellbook",
+    "archetype": "blue",
+    "rarity": "common",
+    "description": "Page one says not to skip page one.",
+    "set": "base",
+    "number": 39
+  },
+  {
+    "id": "card_blue_common_mana_crystal",
+    "name": "Mana Crystal",
+    "archetype": "blue",
+    "rarity": "common",
+    "description": "Cold to the touch until the moment it is needed.",
+    "set": "base",
+    "number": 40
+  },
+  {
+    "id": "card_blue_common_spell_scroll",
+    "name": "Spell Scroll",
+    "archetype": "blue",
+    "rarity": "common",
+    "description": "One use, one chance, no rereading.",
+    "set": "base",
+    "number": 41
+  },
+  {
+    "id": "card_blue_common_novice_wand",
+    "name": "Novice Wand",
+    "archetype": "blue",
+    "rarity": "common",
+    "description": "Sparks far more often than it casts.",
+    "set": "base",
+    "number": 42
+  },
+  {
+    "id": "card_blue_common_fire_rune",
+    "name": "Fire Rune",
+    "archetype": "blue",
+    "rarity": "common",
+    "description": "A single stroke that remembers being a bonfire.",
+    "set": "base",
+    "number": 43
+  },
+  {
+    "id": "card_blue_common_ice_rune",
+    "name": "Ice Rune",
+    "archetype": "blue",
+    "rarity": "common",
+    "description": "Draws the warmth out of the air around it.",
+    "set": "base",
+    "number": 44
+  },
+  {
+    "id": "card_blue_common_familiar",
+    "name": "Familiar",
+    "archetype": "blue",
+    "rarity": "common",
+    "description": "Small, smug, and better at this than you are.",
+    "set": "base",
+    "number": 45
+  },
+  {
+    "id": "card_blue_rare_fire_spellbook",
+    "name": "Fire Spellbook",
+    "archetype": "blue",
+    "rarity": "rare",
+    "description": "Bound in something that refuses to char.",
+    "set": "base",
+    "number": 46
+  },
+  {
+    "id": "card_blue_rare_ice_spellbook",
+    "name": "Ice Spellbook",
+    "archetype": "blue",
+    "rarity": "rare",
+    "description": "The pages frost over between readings.",
+    "set": "base",
+    "number": 47
+  },
+  {
+    "id": "card_blue_rare_lightning_spellbook",
+    "name": "Lightning Spellbook",
+    "archetype": "blue",
+    "rarity": "rare",
+    "description": "Read it outdoors. Read it quickly.",
+    "set": "base",
+    "number": 48
+  },
+  {
+    "id": "card_blue_rare_curse_tome",
+    "name": "Curse Tome",
+    "archetype": "blue",
+    "rarity": "rare",
+    "description": "It knows your name, and has for some time.",
+    "set": "base",
+    "number": 49
+  },
+  {
+    "id": "card_blue_rare_ritual_circle",
+    "name": "Ritual Circle",
+    "archetype": "blue",
+    "rarity": "rare",
+    "description": "Chalk, candles, and absolutely no improvising.",
+    "set": "base",
+    "number": 50
+  },
+  {
+    "id": "card_blue_rare_enchanters_altar",
+    "name": "Enchanter's Altar",
+    "archetype": "blue",
+    "rarity": "rare",
+    "description": "Lapis in, certainty out. Mostly.",
+    "set": "base",
+    "number": 51
+  },
+  {
+    "id": "card_blue_ender_storm_spellbook",
+    "name": "Storm Spellbook",
+    "archetype": "blue",
+    "rarity": "ender",
+    "description": "Weather stops being a forecast and becomes a choice.",
+    "set": "base",
+    "number": 52
+  },
+  {
+    "id": "card_blue_ender_necromancy_tome",
+    "name": "Necromancy Tome",
+    "archetype": "blue",
+    "rarity": "ender",
+    "description": "Death is a door. This is the handle.",
+    "set": "base",
+    "number": 53
+  },
+  {
+    "id": "card_blue_ender_archwizards_staff",
+    "name": "Archwizard's Staff",
+    "archetype": "blue",
+    "rarity": "ender",
+    "description": "Carried by someone who no longer needs to point it.",
+    "set": "base",
+    "number": 54
+  },
+  {
+    "id": "card_blue_mythic_chaos_emerald",
+    "name": "Blue Chaos Emerald",
+    "archetype": "blue",
+    "rarity": "mythic",
+    "description": "Raw mana, crystallised and patient.",
+    "set": "base",
+    "number": 55
+  },
+  {
+    "id": "card_yellow_common_cooking_pot",
+    "name": "Cooking Pot",
+    "archetype": "yellow",
+    "rarity": "common",
+    "description": "Everything good starts by going in here.",
+    "set": "base",
+    "number": 56
+  },
+  {
+    "id": "card_yellow_common_tomato",
+    "name": "Tomato",
+    "archetype": "yellow",
+    "rarity": "common",
+    "description": "Botanically arguable, culinarily essential.",
+    "set": "base",
+    "number": 57
+  },
+  {
+    "id": "card_yellow_common_cutting_board",
+    "name": "Cutting Board",
+    "archetype": "yellow",
+    "rarity": "common",
+    "description": "Scarred by ten thousand dinners.",
+    "set": "base",
+    "number": 58
+  },
+  {
+    "id": "card_yellow_common_skillet",
+    "name": "Skillet",
+    "archetype": "yellow",
+    "rarity": "common",
+    "description": "Doubles as a weapon at short notice.",
+    "set": "base",
+    "number": 59
+  },
+  {
+    "id": "card_yellow_common_stove",
+    "name": "Stove",
+    "archetype": "yellow",
+    "rarity": "common",
+    "description": "The warmest block in any base.",
+    "set": "base",
+    "number": 60
+  },
+  {
+    "id": "card_yellow_common_gardener_ribbit",
+    "name": "Gardener Ribbit",
+    "archetype": "yellow",
+    "rarity": "common",
+    "description": "Talks to the cabbages. The cabbages listen.",
+    "set": "base",
+    "number": 61
+  },
+  {
+    "id": "card_yellow_common_cabbage",
+    "name": "Cabbage",
+    "archetype": "yellow",
+    "rarity": "common",
+    "description": "Humble, hardy, and in absolutely everything.",
+    "set": "base",
+    "number": 62
+  },
+  {
+    "id": "card_yellow_rare_hearty_skillet_meal",
+    "name": "Hearty Skillet Meal",
+    "archetype": "yellow",
+    "rarity": "rare",
+    "description": "Enough for two. Eaten by one.",
+    "set": "base",
+    "number": 63
+  },
+  {
+    "id": "card_yellow_rare_well_fed_charm",
+    "name": "Well-Fed Charm",
+    "archetype": "yellow",
+    "rarity": "rare",
+    "description": "Full stomach, steady hands.",
+    "set": "base",
+    "number": 64
+  },
+  {
+    "id": "card_yellow_rare_sorcerer_ribbit_buff",
+    "name": "Sorcerer Ribbit Buff",
+    "archetype": "yellow",
+    "rarity": "rare",
+    "description": "A croak, a shimmer, and suddenly you are faster.",
+    "set": "base",
+    "number": 65
+  },
+  {
+    "id": "card_yellow_rare_honeycomb_harvest",
+    "name": "Honeycomb Harvest",
+    "archetype": "yellow",
+    "rarity": "rare",
+    "description": "Sweet work, furious coworkers.",
+    "set": "base",
+    "number": 66
+  },
+  {
+    "id": "card_yellow_rare_roast_dinner",
+    "name": "Roast Dinner",
+    "archetype": "yellow",
+    "rarity": "rare",
+    "description": "Worth coming home for.",
+    "set": "base",
+    "number": 67
+  },
+  {
+    "id": "card_yellow_ender_golden_feast",
+    "name": "Golden Feast",
+    "archetype": "yellow",
+    "rarity": "ender",
+    "description": "Every plate gilded, every guest immortal for an hour.",
+    "set": "base",
+    "number": 68
+  },
+  {
+    "id": "card_yellow_ender_legendary_cookbook",
+    "name": "Legendary Cookbook",
+    "archetype": "yellow",
+    "rarity": "ender",
+    "description": "Recipes older than the villages that still use them.",
+    "set": "base",
+    "number": 69
+  },
+  {
+    "id": "card_yellow_ender_banquet_table",
+    "name": "Banquet Table",
+    "archetype": "yellow",
+    "rarity": "ender",
+    "description": "Nobody leaves this table hungry, or unchanged.",
+    "set": "base",
+    "number": 70
+  },
+  {
+    "id": "card_yellow_mythic_chaos_emerald",
+    "name": "Yellow Chaos Emerald",
+    "archetype": "yellow",
+    "rarity": "mythic",
+    "description": "Smells faintly of honey. Do not eat it.",
+    "set": "base",
+    "number": 71
+  },
+  {
+    "id": "card_purple_common_illager_camp",
+    "name": "D&T Illager Camp",
+    "archetype": "purple",
+    "rarity": "common",
+    "description": "Tents, torches, and no good intentions.",
+    "set": "base",
+    "number": 72
+  },
+  {
+    "id": "card_purple_common_zombie_horse_ranch",
+    "name": "Zombie Horse Ranch",
+    "archetype": "purple",
+    "rarity": "common",
+    "description": "The fences are new. The horses are not.",
+    "set": "base",
+    "number": 73
+  },
+  {
+    "id": "card_purple_common_graveyard",
+    "name": "Graveyard",
+    "archetype": "purple",
+    "rarity": "common",
+    "description": "Most of the stones are still where they were put.",
+    "set": "base",
+    "number": 74
+  },
+  {
+    "id": "card_purple_common_frog_ranch",
+    "name": "Frog Ranch",
+    "archetype": "purple",
+    "rarity": "common",
+    "description": "Peaceful, until you count the lily pads.",
+    "set": "base",
+    "number": 75
+  },
+  {
+    "id": "card_purple_common_toxic_lair_entrance",
+    "name": "Toxic Lair Entrance",
+    "archetype": "purple",
+    "rarity": "common",
+    "description": "The air changes three blocks before the door.",
+    "set": "base",
+    "number": 76
+  },
+  {
+    "id": "card_purple_common_miners_hut",
+    "name": "Miner's Hut",
+    "archetype": "purple",
+    "rarity": "common",
+    "description": "One bed, one pick, and one very deep hole.",
+    "set": "base",
+    "number": 77
+  },
+  {
+    "id": "card_purple_rare_illager_hideout",
+    "name": "D&T Illager Hideout",
+    "archetype": "purple",
+    "rarity": "rare",
+    "description": "They planned something here. The maps are still pinned up.",
+    "set": "base",
+    "number": 78
+  },
+  {
+    "id": "card_purple_rare_cave_chamber",
+    "name": "Cave Chamber",
+    "archetype": "purple",
+    "rarity": "rare",
+    "description": "Carved, not eroded. Someone wanted this room.",
+    "set": "base",
+    "number": 79
+  },
+  {
+    "id": "card_purple_rare_shrine_low_tier",
+    "name": "Shrine (Low Tier)",
+    "archetype": "purple",
+    "rarity": "rare",
+    "description": "The first step of a very long staircase.",
+    "set": "base",
+    "number": 80
+  },
+  {
+    "id": "card_purple_rare_badlands_miner_outpost",
+    "name": "Badlands Miner Outpost",
+    "archetype": "purple",
+    "rarity": "rare",
+    "description": "Gold in the walls, dust in the lungs.",
+    "set": "base",
+    "number": 81
+  },
+  {
+    "id": "card_purple_rare_trident_trial_monument",
+    "name": "Trident Trial Monument",
+    "archetype": "purple",
+    "rarity": "rare",
+    "description": "The drowned guard it. The trident is the point.",
+    "set": "base",
+    "number": 82
+  },
+  {
+    "id": "card_purple_rare_lost_bunker",
+    "name": "Lost Bunker",
+    "archetype": "purple",
+    "rarity": "rare",
+    "description": "Sealed from the inside, which is the worrying part.",
+    "set": "base",
+    "number": 83
+  },
+  {
+    "id": "card_purple_ender_shrine_level5",
+    "name": "D&T Shrine (Level 5)",
+    "archetype": "purple",
+    "rarity": "ender",
+    "description": "Five floors down, the architecture stops making sense.",
+    "set": "base",
+    "number": 84
+  },
+  {
+    "id": "card_purple_ender_lone_citadel",
+    "name": "Lone Citadel",
+    "archetype": "purple",
+    "rarity": "ender",
+    "description": "One tower, and no road leading to it.",
+    "set": "base",
+    "number": 85
+  },
+  {
+    "id": "card_purple_ender_ominous_vault",
+    "name": "Ominous Vault",
+    "archetype": "purple",
+    "rarity": "ender",
+    "description": "It opens only for the badly omened.",
+    "set": "base",
+    "number": 86
+  },
+  {
+    "id": "card_purple_ender_toxic_lair_boss_room",
+    "name": "Toxic Lair Boss Room",
+    "archetype": "purple",
+    "rarity": "ender",
+    "description": "The ceiling drips. Something down here is patient.",
+    "set": "base",
+    "number": 87
+  },
+  {
+    "id": "card_purple_mythic_chaos_emerald",
+    "name": "Purple Chaos Emerald",
+    "archetype": "purple",
+    "rarity": "mythic",
+    "description": "Found at the bottom of a shrine nobody has mapped.",
+    "set": "base",
+    "number": 88
+  },
+  {
+    "id": "card_purple_mythic_ominous_shrine_key",
+    "name": "Ominous Shrine Key",
+    "archetype": "purple",
+    "rarity": "mythic",
+    "description": "Turning it is the easy part.",
+    "set": "base",
+    "number": 89
+  },
+  {
+    "id": "card_purple_goldencaramel_champion_of_the_shrine",
+    "name": "Champion of the Shrine",
+    "archetype": "purple",
+    "rarity": "golden_caramel",
+    "description": "Went down five floors. Came back up alone.",
+    "set": "base",
+    "number": 90
+  },
+  {
+    "id": "card_green_common_happy_ghast",
+    "name": "Happy Ghast",
+    "archetype": "green",
+    "rarity": "common",
+    "description": "Enormous, airborne, and delighted about it.",
+    "set": "base",
+    "number": 91
+  },
+  {
+    "id": "card_green_common_dried_ghast",
+    "name": "Dried Ghast",
+    "archetype": "green",
+    "rarity": "common",
+    "description": "Add water. Wait. Be patient.",
+    "set": "base",
+    "number": 92
+  },
+  {
+    "id": "card_green_common_ghastling",
+    "name": "Ghastling",
+    "archetype": "green",
+    "rarity": "common",
+    "description": "Small enough to carry, loud enough to regret it.",
+    "set": "base",
+    "number": 93
+  },
+  {
+    "id": "card_green_common_elytra",
+    "name": "Elytra",
+    "archetype": "green",
+    "rarity": "common",
+    "description": "Found on the dead. Worn by the reckless.",
+    "set": "base",
+    "number": 94
+  },
+  {
+    "id": "card_green_common_firework_rocket",
+    "name": "Firework Rocket",
+    "archetype": "green",
+    "rarity": "common",
+    "description": "Celebration and propulsion share a recipe.",
+    "set": "base",
+    "number": 95
+  },
+  {
+    "id": "card_green_common_phantom_membrane",
+    "name": "Phantom Membrane",
+    "archetype": "green",
+    "rarity": "common",
+    "description": "Proof that you should have slept.",
+    "set": "base",
+    "number": 96
+  },
+  {
+    "id": "card_green_common_well",
+    "name": "D&T Well",
+    "archetype": "green",
+    "rarity": "common",
+    "description": "Cool water, and a very long way down.",
+    "set": "base",
+    "number": 97
+  },
+  {
+    "id": "card_green_rare_aether_valkyrie",
+    "name": "Aether Valkyrie",
+    "archetype": "green",
+    "rarity": "rare",
+    "description": "Will not fight you until you are rude enough.",
+    "set": "base",
+    "number": 98
+  },
+  {
+    "id": "card_green_rare_aether_cockatrice",
+    "name": "Aether Cockatrice",
+    "archetype": "green",
+    "rarity": "rare",
+    "description": "Poison, on the wing.",
+    "set": "base",
+    "number": 99
+  },
+  {
+    "id": "card_green_rare_aechor_plant",
+    "name": "Aechor Plant",
+    "archetype": "green",
+    "rarity": "rare",
+    "description": "Rooted, patient, and armed.",
+    "set": "base",
+    "number": 100
+  },
+  {
+    "id": "card_green_rare_nether_keep",
+    "name": "D&T Nether Keep",
+    "archetype": "green",
+    "rarity": "rare",
+    "description": "Basalt walls, and something still holding them.",
+    "set": "base",
+    "number": 101
+  },
+  {
+    "id": "card_green_rare_piglin_outstation",
+    "name": "D&T Piglin Outstation",
+    "archetype": "green",
+    "rarity": "rare",
+    "description": "Gold-plated, poorly defended, heavily alarmed.",
+    "set": "base",
+    "number": 102
+  },
+  {
+    "id": "card_green_rare_elytra_trim_template",
+    "name": "Elytra Trim Template",
+    "archetype": "green",
+    "rarity": "rare",
+    "description": "For those who fly and want to be seen doing it.",
+    "set": "base",
+    "number": 103
+  },
+  {
+    "id": "card_green_ender_sun_spirit",
+    "name": "Aether Sun Spirit",
+    "archetype": "green",
+    "rarity": "ender",
+    "description": "Ends the eternal winter, for a price.",
+    "set": "base",
+    "number": 104
+  },
+  {
+    "id": "card_green_ender_slider",
+    "name": "Aether Slider",
+    "archetype": "green",
+    "rarity": "ender",
+    "description": "It does not walk. It arrives.",
+    "set": "base",
+    "number": 105
+  },
+  {
+    "id": "card_green_ender_end_ship",
+    "name": "D&T End Ship",
+    "archetype": "green",
+    "rarity": "ender",
+    "description": "Still moored to nothing, a thousand blocks up.",
+    "set": "base",
+    "number": 106
+  },
+  {
+    "id": "card_green_ender_end_castle",
+    "name": "D&T End Castle",
+    "archetype": "green",
+    "rarity": "ender",
+    "description": "Purpur battlements over an endless drop.",
+    "set": "base",
+    "number": 107
+  },
+  {
+    "id": "card_green_mythic_chaos_emerald",
+    "name": "Green Chaos Emerald",
+    "archetype": "green",
+    "rarity": "mythic",
+    "description": "Weightless in the hand, and eager to leave it.",
+    "set": "base",
+    "number": 108
+  },
+  {
+    "id": "card_cyan_common_spur_coin",
+    "name": "Spur Coin",
+    "archetype": "cyan",
+    "rarity": "common",
+    "description": "The smallest denomination anyone still counts.",
+    "set": "base",
+    "number": 109
+  },
+  {
+    "id": "card_cyan_common_bevel_coin",
+    "name": "Bevel Coin",
+    "archetype": "cyan",
+    "rarity": "common",
+    "description": "Eight spurs, and a nicer edge.",
+    "set": "base",
+    "number": 110
+  },
+  {
+    "id": "card_cyan_common_copper_coin",
+    "name": "Copper Coin",
+    "archetype": "cyan",
+    "rarity": "common",
+    "description": "Green at the rim, honest in the hand.",
+    "set": "base",
+    "number": 111
+  },
+  {
+    "id": "card_cyan_common_merchant_ribbit",
+    "name": "Merchant Ribbit",
+    "archetype": "cyan",
+    "rarity": "common",
+    "description": "Will haggle until one of you croaks.",
+    "set": "base",
+    "number": 112
+  },
+  {
+    "id": "card_cyan_common_tavern",
+    "name": "D&T Tavern",
+    "archetype": "cyan",
+    "rarity": "common",
+    "description": "Beds upstairs, rumours downstairs.",
+    "set": "base",
+    "number": 113
+  },
+  {
+    "id": "card_cyan_common_ribbit_village",
+    "name": "Ribbit Village",
+    "archetype": "cyan",
+    "rarity": "common",
+    "description": "Thatch, ponds, and a surprisingly good market.",
+    "set": "base",
+    "number": 114
+  },
+  {
+    "id": "card_cyan_common_amethyst_shard",
+    "name": "Amethyst Shard",
+    "archetype": "cyan",
+    "rarity": "common",
+    "description": "Chimes when struck. Sells well regardless.",
+    "set": "base",
+    "number": 115
+  },
+  {
+    "id": "card_cyan_rare_sprocket_coin",
+    "name": "Sprocket Coin",
+    "archetype": "cyan",
+    "rarity": "rare",
+    "description": "Minted for people who move real weight.",
+    "set": "base",
+    "number": 116
+  },
+  {
+    "id": "card_cyan_rare_cog_coin",
+    "name": "Cog Coin",
+    "archetype": "cyan",
+    "rarity": "rare",
+    "description": "Heavy enough to matter, small enough to hide.",
+    "set": "base",
+    "number": 117
+  },
+  {
+    "id": "card_cyan_rare_bank_card",
+    "name": "Bank Card",
+    "archetype": "cyan",
+    "rarity": "rare",
+    "description": "Your whole fortune, folded into a pocket.",
+    "set": "base",
+    "number": 118
+  },
+  {
+    "id": "card_cyan_rare_vendor_block",
+    "name": "Vendor Block",
+    "archetype": "cyan",
+    "rarity": "rare",
+    "description": "Sells without sleeping, haggling or complaining.",
+    "set": "base",
+    "number": 119
+  },
+  {
+    "id": "card_cyan_rare_tavern_cartographer",
+    "name": "Tavern Cartographer",
+    "archetype": "cyan",
+    "rarity": "rare",
+    "description": "Sells maps to places she has never been.",
+    "set": "base",
+    "number": 120
+  },
+  {
+    "id": "card_cyan_ender_crown_coin",
+    "name": "Crown Coin",
+    "archetype": "cyan",
+    "rarity": "ender",
+    "description": "One crown buys a village. Two buys its silence.",
+    "set": "base",
+    "number": 121
+  },
+  {
+    "id": "card_cyan_ender_blaze_banker",
+    "name": "Blaze Banker",
+    "archetype": "cyan",
+    "rarity": "ender",
+    "description": "Keeps the ledger burning.",
+    "set": "base",
+    "number": 122
+  },
+  {
+    "id": "card_cyan_ender_auction_house",
+    "name": "Auction House",
+    "archetype": "cyan",
+    "rarity": "ender",
+    "description": "Where the last card you need costs everything you have.",
+    "set": "base",
+    "number": 123
+  },
+  {
+    "id": "card_cyan_mythic_chaos_emerald",
+    "name": "Cyan Chaos Emerald",
+    "archetype": "cyan",
+    "rarity": "mythic",
+    "description": "Priceless, which has never stopped anyone bidding.",
+    "set": "base",
+    "number": 124
+  },
+  {
+    "id": "card_cyan_mythic_sun_coin",
+    "name": "Sun Coin",
+    "archetype": "cyan",
+    "rarity": "mythic",
+    "description": "The highest mark ever struck. Most never see one.",
+    "set": "base",
+    "number": 125
+  },
+  {
+    "id": "card_cyan_goldencaramel_master_emerald",
+    "name": "The Master Emerald",
+    "archetype": "cyan",
+    "rarity": "golden_caramel",
+    "description": "It keeps the other seven in check.",
+    "set": "base",
+    "number": 126
+  }
+]

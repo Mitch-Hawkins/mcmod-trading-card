@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/generated",
+  "comment": "Layers are tinted per card by CardItemColor: layer0 = archetype colour, layer1 = rarity colour, layer2 = archetype accent.",
+  "textures": {
+    "layer0": "tradingcards:item/card_face",
+    "layer1": "tradingcards:item/card_frame",
+    "layer2": "tradingcards:item/card_emblem"
+  }
+}

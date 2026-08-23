@@ -1,0 +1,37 @@
+{
+  "white": {
+    "name": "White",
+    "color": "#D8D5CB",
+    "accent": "#FFFFFF"
+  },
+  "red": {
+    "name": "Red",
+    "color": "#B03A2E",
+    "accent": "#E8743B"
+  },
+  "blue": {
+    "name": "Blue",
+    "color": "#2E5FA3",
+    "accent": "#78B4E8"
+  },
+  "yellow": {
+    "name": "Yellow",
+    "color": "#D9A62E",
+    "accent": "#F5DC7A"
+  },
+  "purple": {
+    "name": "Purple",
+    "color": "#6B3FA0",
+    "accent": "#B98CD6"
+  },
+  "green": {
+    "name": "Green",
+    "color": "#3B8E4A",
+    "accent": "#86D492"
+  },
+  "cyan": {
+    "name": "Cyan",
+    "color": "#2A9D9D",
+    "accent": "#7FDCDC"
+  }
+}

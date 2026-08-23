@@ -1,0 +1,42 @@
+# gradle
+build/
+.gradle/
+
+# neoforge run directories. run/config/tradingcards/ is regenerated from
+# src/main/resources/tradingcards/defaults by the syncCardConfig task before every run, so it is a
+# build artifact -- edit the templates under src/, not the copy in run/.
+run/
+runs/
+run-data/
+
+# Data generator output. The generated resources ARE committed, so a fresh clone builds a complete
+# jar without having to run `runData` first -- the global loot modifier files live here. Only the
+# provider's hash cache is ignored. Re-run `./gradlew runData` after changing a data provider.
+src/generated/resources/.cache/
+
+# eclipse / buildship (VS Code Java uses these under the hood)
+bin/
+*.launch
+.settings/
+.metadata/
+.classpath
+.project
+eclipse/
+
+# idea
+out/
+*.ipr
+*.iws
+*.iml
+.idea/
+
+# vscode — keep shared config, ignore machine-specific generated bits
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# maven-publish local repo
+repo/
+
+# macOS
+.DS_Store

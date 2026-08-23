@@ -1,0 +1,32 @@
+{
+  "common": {
+    "name": "Common",
+    "color": "#B8B8B8",
+    "glint": false,
+    "weight": 50
+  },
+  "rare": {
+    "name": "Rare",
+    "color": "#4AC5D8",
+    "glint": false,
+    "weight": 25
+  },
+  "ender": {
+    "name": "Ender",
+    "color": "#B45ED8",
+    "glint": false,
+    "weight": 12
+  },
+  "mythic": {
+    "name": "Mythic",
+    "color": "#8E44D0",
+    "glint": true,
+    "weight": 8
+  },
+  "golden_caramel": {
+    "name": "Golden Caramel",
+    "color": "#C68A3A",
+    "glint": true,
+    "weight": 5
+  }
+}
