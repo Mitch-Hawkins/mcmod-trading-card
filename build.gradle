@@ -75,8 +75,12 @@ neoForge {
     }
 }
 
-// Include resources produced by the data generators, if/when they get used.
-sourceSets.main.resources { srcDir 'src/generated/resources' }
+// Include resources produced by the data generators. The .cache folder holds the data generator's
+// own up-to-date-check hashes, not game content, so it is excluded from what gets packaged.
+sourceSets.main.resources {
+    srcDir 'src/generated/resources'
+    exclude '.cache/**'
+}
 
 dependencies {
     // Minecraft + NeoForge are supplied by the moddev plugin above.
