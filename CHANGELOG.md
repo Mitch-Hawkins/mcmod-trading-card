@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Shapeless crafting recipe for the Card Binder: a book and blue dye. Generated via
+  `ModRecipeProvider` alongside the matching "know the recipe" advancement.
 - Data-driven card sets: cards are declared in `config/tradingcards/cards.json` as a flat JSON
   array, with archetypes and rarities (colours, glint, pack weights) in sibling `archetypes.json`
   and `rarities.json`. Defaults are written out on first run.

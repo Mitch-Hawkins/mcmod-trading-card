@@ -16,5 +16,8 @@ public final class ModDataGenerators {
         event.getGenerator().addProvider(event.includeServer(),
                 new ModLootModifierProvider(event.getGenerator().getPackOutput(),
                         event.getLookupProvider()));
+        event.getGenerator().addProvider(event.includeServer(),
+                new ModRecipeProvider(event.getGenerator().getPackOutput(),
+                        event.getLookupProvider()));
     }
 }

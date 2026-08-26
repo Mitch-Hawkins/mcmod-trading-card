@@ -374,7 +374,10 @@ provider. A modpack can disable the whole thing by overriding
 
 ### Card Binder
 
-A binder that files cards across **9 pages of 9 pockets** (81 cards). Right-clicking it in either
+Crafted **shapeless** from a book and blue dye — dye a book, get a binder. Knowing the recipe
+unlocks the moment you pick up a book, same as vanilla's own book-based recipes.
+
+A binder files cards across **9 pages of 9 pockets** (81 cards). Right-clicking it in either
 hand opens its screen: one 3x3 page at a time, with the player's inventory below. Turn pages with
 the on-screen arrows or by scrolling the mouse wheel.
 
@@ -433,7 +436,8 @@ src/main/java/com/example/tradingcards/
 │   └── AddBoosterPackModifier.java   the global loot modifier itself
 ├── data/
 │   ├── ModDataGenerators.java        wires providers into runData
-│   └── ModLootModifierProvider.java  generates the loot modifier JSON
+│   ├── ModLootModifierProvider.java  generates the loot modifier JSON
+│   └── ModRecipeProvider.java        generates the card binder's crafting recipe
 ├── pack/
 │   ├── PackRoll.java                 decides a pack's contents, incl. the guaranteed final card
 │   └── PackOpenings.java             reveals a pack's cards one at a time, on a tick queue
